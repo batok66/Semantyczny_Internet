@@ -1,0 +1,1240 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="urn:webprotege:ontology:c3a81624-5bd6-462c-b8c0-0a1eae574675"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="urn:webprotege:ontology:c3a81624-5bd6-462c-b8c0-0a1eae574675">
+    <Prefix name="" IRI="urn:webprotege:ontology:c3a81624-5bd6-462c-b8c0-0a1eae574675#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Prefix name="star-wars" IRI="https://DreamTeam/star-wars/"/>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:Blaster"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:Character"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:DeathStar"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:Droid"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:Episode"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:ForceUser"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:Jedi"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:JediMaster"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:JediOnlyMaster"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:Lightsaber"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:LightsaberWielder"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:Organisation"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:Pilot"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:Planet"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:Sith"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:Spaceship"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:TVSeries"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="star-wars:Weapon"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="star-wars:characterOrganisation"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="star-wars:comesFromPlanet"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="star-wars:hasAWeapon"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="star-wars:isEnemyOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="star-wars:isHomePlanetOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="star-wars:isMasterOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="star-wars:isPilotedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="star-wars:pilotsSpaceship"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty abbreviatedIRI="star-wars:characterName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty abbreviatedIRI="star-wars:characterSpiece"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty abbreviatedIRI="star-wars:isForceSensitive"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty abbreviatedIRI="star-wars:lightsaberColor"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty abbreviatedIRI="star-wars:planetType"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty abbreviatedIRI="star-wars:premiereDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty abbreviatedIRI="star-wars:title"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:C-3PO"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:Corellia"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:Coruscant"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:DarthVader"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:GalacticEmpire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:HanSolo"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:MilleniumFalcon"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:ObiWanKenobi"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:R2-D2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:Rebeliants"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:Tatooine"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:X-Wing"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:Yoda"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:Episode_IV_A_new_hope"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:Episode_VI"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="star-wars:Episode_V"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class abbreviatedIRI="star-wars:ForceUser"/>
+        <ObjectUnionOf>
+            <Class abbreviatedIRI="star-wars:Jedi"/>
+            <Class abbreviatedIRI="star-wars:Sith"/>
+        </ObjectUnionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class abbreviatedIRI="star-wars:JediOnlyMaster"/>
+        <ObjectIntersectionOf>
+            <Class abbreviatedIRI="star-wars:Jedi"/>
+            <ObjectAllValuesFrom>
+                <ObjectProperty abbreviatedIRI="star-wars:isMasterOf"/>
+                <Class abbreviatedIRI="star-wars:Jedi"/>
+            </ObjectAllValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class abbreviatedIRI="star-wars:LightsaberWielder"/>
+        <ObjectIntersectionOf>
+            <Class abbreviatedIRI="star-wars:Character"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty abbreviatedIRI="star-wars:hasAWeapon"/>
+                <Class abbreviatedIRI="star-wars:Lightsaber"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:Blaster"/>
+        <Class abbreviatedIRI="star-wars:Weapon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:DeathStar"/>
+        <Class abbreviatedIRI="star-wars:Spaceship"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:DeathStar"/>
+        <Class abbreviatedIRI="star-wars:Weapon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:Droid"/>
+        <Class abbreviatedIRI="star-wars:Character"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:ForceUser"/>
+        <Class abbreviatedIRI="star-wars:Character"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:Jedi"/>
+        <Class abbreviatedIRI="star-wars:Character"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:JediMaster"/>
+        <Class abbreviatedIRI="star-wars:Jedi"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:JediMaster"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="star-wars:hasAWeapon"/>
+            <Class abbreviatedIRI="star-wars:Lightsaber"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:JediMaster"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="star-wars:isMasterOf"/>
+            <Class abbreviatedIRI="star-wars:Jedi"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:JediMaster"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty abbreviatedIRI="star-wars:isMasterOf"/>
+            <Class abbreviatedIRI="star-wars:Jedi"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:Lightsaber"/>
+        <Class abbreviatedIRI="star-wars:Weapon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:Organisation"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="star-wars:isEnemyOf"/>
+            <Class abbreviatedIRI="star-wars:Organisation"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:Pilot"/>
+        <Class abbreviatedIRI="star-wars:Character"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:Pilot"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="star-wars:pilotsSpaceship"/>
+            <Class abbreviatedIRI="star-wars:Spaceship"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:Planet"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="star-wars:isHomePlanetOf"/>
+            <Class abbreviatedIRI="star-wars:Character"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:Sith"/>
+        <Class abbreviatedIRI="star-wars:Character"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:Spaceship"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="star-wars:isPilotedBy"/>
+            <Class abbreviatedIRI="star-wars:Pilot"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:TVSeries"/>
+        <DataSomeValuesFrom>
+            <DataProperty abbreviatedIRI="star-wars:premiereDate"/>
+            <Datatype abbreviatedIRI="xsd:dateTime"/>
+        </DataSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="star-wars:Weapon"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Blaster"/>
+        <Class abbreviatedIRI="star-wars:DeathStar"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Blaster"/>
+        <Class abbreviatedIRI="star-wars:Lightsaber"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Character"/>
+        <Class abbreviatedIRI="star-wars:Episode"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Character"/>
+        <Class abbreviatedIRI="star-wars:Organisation"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Character"/>
+        <Class abbreviatedIRI="star-wars:Planet"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Character"/>
+        <Class abbreviatedIRI="star-wars:Spaceship"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Character"/>
+        <Class abbreviatedIRI="star-wars:Weapon"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:DeathStar"/>
+        <Class abbreviatedIRI="star-wars:Lightsaber"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Droid"/>
+        <Class abbreviatedIRI="star-wars:Jedi"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Droid"/>
+        <Class abbreviatedIRI="star-wars:LightsaberWielder"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Droid"/>
+        <Class abbreviatedIRI="star-wars:Sith"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Episode"/>
+        <Class abbreviatedIRI="star-wars:Organisation"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Episode"/>
+        <Class abbreviatedIRI="star-wars:Planet"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Episode"/>
+        <Class abbreviatedIRI="star-wars:Spaceship"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Episode"/>
+        <Class abbreviatedIRI="star-wars:TVSeries"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Episode"/>
+        <Class abbreviatedIRI="star-wars:Weapon"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Jedi"/>
+        <Class abbreviatedIRI="star-wars:Sith"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Organisation"/>
+        <Class abbreviatedIRI="star-wars:Planet"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Organisation"/>
+        <Class abbreviatedIRI="star-wars:Spaceship"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Organisation"/>
+        <Class abbreviatedIRI="star-wars:Weapon"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Planet"/>
+        <Class abbreviatedIRI="star-wars:Spaceship"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI="star-wars:Planet"/>
+        <Class abbreviatedIRI="star-wars:Weapon"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Droid"/>
+        <NamedIndividual abbreviatedIRI="star-wars:C-3PO"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Planet"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Corellia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Planet"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Coruscant"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:LightsaberWielder"/>
+        <NamedIndividual abbreviatedIRI="star-wars:DarthVader"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Pilot"/>
+        <NamedIndividual abbreviatedIRI="star-wars:DarthVader"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Sith"/>
+        <NamedIndividual abbreviatedIRI="star-wars:DarthVader"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="star-wars:hasAWeapon"/>
+            <Class abbreviatedIRI="star-wars:Lightsaber"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual abbreviatedIRI="star-wars:DarthVader"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Episode"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Episode_IV_A_new_hope"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Episode"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Episode_V"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Episode"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Episode_VI"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Organisation"/>
+        <NamedIndividual abbreviatedIRI="star-wars:GalacticEmpire"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Pilot"/>
+        <NamedIndividual abbreviatedIRI="star-wars:HanSolo"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="star-wars:hasAWeapon"/>
+            <Class abbreviatedIRI="star-wars:Blaster"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual abbreviatedIRI="star-wars:HanSolo"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Jedi"/>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:LightsaberWielder"/>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Pilot"/>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="star-wars:hasAWeapon"/>
+            <Class abbreviatedIRI="star-wars:Lightsaber"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Spaceship"/>
+        <NamedIndividual abbreviatedIRI="star-wars:MilleniumFalcon"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Jedi"/>
+        <NamedIndividual abbreviatedIRI="star-wars:ObiWanKenobi"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:LightsaberWielder"/>
+        <NamedIndividual abbreviatedIRI="star-wars:ObiWanKenobi"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="star-wars:hasAWeapon"/>
+            <Class abbreviatedIRI="star-wars:Lightsaber"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual abbreviatedIRI="star-wars:ObiWanKenobi"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Droid"/>
+        <NamedIndividual abbreviatedIRI="star-wars:R2-D2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="star-wars:hasAWeapon"/>
+            <Class abbreviatedIRI="star-wars:Blaster"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual abbreviatedIRI="star-wars:R2-D2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Organisation"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Rebeliants"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Planet"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Tatooine"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Spaceship"/>
+        <NamedIndividual abbreviatedIRI="star-wars:X-Wing"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:Jedi"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Yoda"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="star-wars:LightsaberWielder"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Yoda"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="star-wars:hasAWeapon"/>
+            <Class abbreviatedIRI="star-wars:Lightsaber"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual abbreviatedIRI="star-wars:Yoda"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:isHomePlanetOf"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Corellia"/>
+        <NamedIndividual abbreviatedIRI="star-wars:HanSolo"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:isHomePlanetOf"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Coruscant"/>
+        <NamedIndividual abbreviatedIRI="star-wars:ObiWanKenobi"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:characterOrganisation"/>
+        <NamedIndividual abbreviatedIRI="star-wars:DarthVader"/>
+        <NamedIndividual abbreviatedIRI="star-wars:GalacticEmpire"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:comesFromPlanet"/>
+        <NamedIndividual abbreviatedIRI="star-wars:DarthVader"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Tatooine"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:isEnemyOf"/>
+        <NamedIndividual abbreviatedIRI="star-wars:GalacticEmpire"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Rebeliants"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:characterOrganisation"/>
+        <NamedIndividual abbreviatedIRI="star-wars:HanSolo"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Rebeliants"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:comesFromPlanet"/>
+        <NamedIndividual abbreviatedIRI="star-wars:HanSolo"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Corellia"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:pilotsSpaceship"/>
+        <NamedIndividual abbreviatedIRI="star-wars:HanSolo"/>
+        <NamedIndividual abbreviatedIRI="star-wars:MilleniumFalcon"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:characterOrganisation"/>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Rebeliants"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:comesFromPlanet"/>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Tatooine"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:pilotsSpaceship"/>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+        <NamedIndividual abbreviatedIRI="star-wars:X-Wing"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:isPilotedBy"/>
+        <NamedIndividual abbreviatedIRI="star-wars:MilleniumFalcon"/>
+        <NamedIndividual abbreviatedIRI="star-wars:HanSolo"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:characterOrganisation"/>
+        <NamedIndividual abbreviatedIRI="star-wars:ObiWanKenobi"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Rebeliants"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:comesFromPlanet"/>
+        <NamedIndividual abbreviatedIRI="star-wars:ObiWanKenobi"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Coruscant"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:isMasterOf"/>
+        <NamedIndividual abbreviatedIRI="star-wars:ObiWanKenobi"/>
+        <NamedIndividual abbreviatedIRI="star-wars:DarthVader"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:isMasterOf"/>
+        <NamedIndividual abbreviatedIRI="star-wars:ObiWanKenobi"/>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:characterOrganisation"/>
+        <NamedIndividual abbreviatedIRI="star-wars:R2-D2"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Rebeliants"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:isEnemyOf"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Rebeliants"/>
+        <NamedIndividual abbreviatedIRI="star-wars:GalacticEmpire"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:isHomePlanetOf"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Tatooine"/>
+        <NamedIndividual abbreviatedIRI="star-wars:DarthVader"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:isHomePlanetOf"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Tatooine"/>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:isPilotedBy"/>
+        <NamedIndividual abbreviatedIRI="star-wars:X-Wing"/>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:characterOrganisation"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Yoda"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Rebeliants"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI="star-wars:isMasterOf"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Yoda"/>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:characterSpiece"/>
+        <NamedIndividual abbreviatedIRI="star-wars:C-3PO"/>
+        <Literal>Droid</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:isForceSensitive"/>
+        <NamedIndividual abbreviatedIRI="star-wars:C-3PO"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:planetType"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Corellia"/>
+        <Literal>Industrial Planet</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:planetType"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Coruscant"/>
+        <Literal>City Planet</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:characterName"/>
+        <NamedIndividual abbreviatedIRI="star-wars:DarthVader"/>
+        <Literal>Anakin Skywalker</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:characterName"/>
+        <NamedIndividual abbreviatedIRI="star-wars:DarthVader"/>
+        <Literal>Darth Vader</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:characterSpiece"/>
+        <NamedIndividual abbreviatedIRI="star-wars:DarthVader"/>
+        <Literal>Human</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:isForceSensitive"/>
+        <NamedIndividual abbreviatedIRI="star-wars:DarthVader"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:lightsaberColor"/>
+        <NamedIndividual abbreviatedIRI="star-wars:DarthVader"/>
+        <Literal>Red</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:premiereDate"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Episode_IV_A_new_hope"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">1977-05-25T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:title"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Episode_IV_A_new_hope"/>
+        <Literal>A New Hope</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:premiereDate"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Episode_V"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">1980-05-21T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:title"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Episode_V"/>
+        <Literal>The Empire Strikes Back</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:premiereDate"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Episode_VI"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">1983-05-25T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:title"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Episode_VI"/>
+        <Literal>The Return of the Jedi</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:characterName"/>
+        <NamedIndividual abbreviatedIRI="star-wars:HanSolo"/>
+        <Literal>Han Solo</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:characterSpiece"/>
+        <NamedIndividual abbreviatedIRI="star-wars:HanSolo"/>
+        <Literal>Human</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:isForceSensitive"/>
+        <NamedIndividual abbreviatedIRI="star-wars:HanSolo"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:characterName"/>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+        <Literal>Luke Skywalker</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:characterSpiece"/>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+        <Literal>Human</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:isForceSensitive"/>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:lightsaberColor"/>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+        <Literal>Blue</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:lightsaberColor"/>
+        <NamedIndividual abbreviatedIRI="star-wars:LukeSkywalker"/>
+        <Literal>Green</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:characterName"/>
+        <NamedIndividual abbreviatedIRI="star-wars:ObiWanKenobi"/>
+        <Literal>Ben Kenobi</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:characterName"/>
+        <NamedIndividual abbreviatedIRI="star-wars:ObiWanKenobi"/>
+        <Literal>Obi Wan Kenobi</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:characterSpiece"/>
+        <NamedIndividual abbreviatedIRI="star-wars:ObiWanKenobi"/>
+        <Literal>Human</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:isForceSensitive"/>
+        <NamedIndividual abbreviatedIRI="star-wars:ObiWanKenobi"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:lightsaberColor"/>
+        <NamedIndividual abbreviatedIRI="star-wars:ObiWanKenobi"/>
+        <Literal>Blue</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:characterSpiece"/>
+        <NamedIndividual abbreviatedIRI="star-wars:R2-D2"/>
+        <Literal>Droid</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:isForceSensitive"/>
+        <NamedIndividual abbreviatedIRI="star-wars:R2-D2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:planetType"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Tatooine"/>
+        <Literal>Desert Planet</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:characterName"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Yoda"/>
+        <Literal>Yoda</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:characterSpiece"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Yoda"/>
+        <Literal>Unknown</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:isForceSensitive"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Yoda"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="star-wars:lightsaberColor"/>
+        <NamedIndividual abbreviatedIRI="star-wars:Yoda"/>
+        <Literal>Green</Literal>
+    </DataPropertyAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="star-wars:characterOrganisation"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="star-wars:comesFromPlanet"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="star-wars:hasAWeapon"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="star-wars:isEnemyOf"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="star-wars:isHomePlanetOf"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="star-wars:isMasterOf"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="star-wars:isPilotedBy"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="star-wars:pilotsSpaceship"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="star-wars:characterOrganisation"/>
+        <Class abbreviatedIRI="star-wars:Character"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="star-wars:comesFromPlanet"/>
+        <Class abbreviatedIRI="star-wars:Character"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="star-wars:hasAWeapon"/>
+        <Class abbreviatedIRI="star-wars:Character"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="star-wars:isEnemyOf"/>
+        <Class abbreviatedIRI="star-wars:Organisation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="star-wars:isHomePlanetOf"/>
+        <Class abbreviatedIRI="star-wars:Planet"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="star-wars:isMasterOf"/>
+        <ObjectUnionOf>
+            <Class abbreviatedIRI="star-wars:Jedi"/>
+            <Class abbreviatedIRI="star-wars:Sith"/>
+        </ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="star-wars:isPilotedBy"/>
+        <Class abbreviatedIRI="star-wars:Spaceship"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="star-wars:pilotsSpaceship"/>
+        <Class abbreviatedIRI="star-wars:Pilot"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="star-wars:characterOrganisation"/>
+        <Class abbreviatedIRI="star-wars:Organisation"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="star-wars:comesFromPlanet"/>
+        <Class abbreviatedIRI="star-wars:Planet"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="star-wars:hasAWeapon"/>
+        <Class abbreviatedIRI="star-wars:Weapon"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="star-wars:isEnemyOf"/>
+        <Class abbreviatedIRI="star-wars:Organisation"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="star-wars:isHomePlanetOf"/>
+        <Class abbreviatedIRI="star-wars:Character"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="star-wars:isMasterOf"/>
+        <ObjectUnionOf>
+            <Class abbreviatedIRI="star-wars:Jedi"/>
+            <Class abbreviatedIRI="star-wars:Sith"/>
+        </ObjectUnionOf>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="star-wars:isPilotedBy"/>
+        <Class abbreviatedIRI="star-wars:Pilot"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="star-wars:pilotsSpaceship"/>
+        <Class abbreviatedIRI="star-wars:Spaceship"/>
+    </ObjectPropertyRange>
+    <SubDataPropertyOf>
+        <DataProperty abbreviatedIRI="star-wars:characterName"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty abbreviatedIRI="star-wars:isForceSensitive"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty abbreviatedIRI="star-wars:lightsaberColor"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty abbreviatedIRI="star-wars:premiereDate"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty abbreviatedIRI="star-wars:title"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <FunctionalDataProperty>
+        <DataProperty abbreviatedIRI="star-wars:premiereDate"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty abbreviatedIRI="star-wars:characterName"/>
+        <Class abbreviatedIRI="star-wars:Character"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty abbreviatedIRI="star-wars:characterSpiece"/>
+        <Class abbreviatedIRI="star-wars:Character"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty abbreviatedIRI="star-wars:isForceSensitive"/>
+        <Class abbreviatedIRI="star-wars:Character"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty abbreviatedIRI="star-wars:lightsaberColor"/>
+        <Class abbreviatedIRI="star-wars:LightsaberWielder"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty abbreviatedIRI="star-wars:planetType"/>
+        <Class abbreviatedIRI="star-wars:Planet"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty abbreviatedIRI="star-wars:premiereDate"/>
+        <ObjectUnionOf>
+            <Class abbreviatedIRI="star-wars:Episode"/>
+            <Class abbreviatedIRI="star-wars:TVSeries"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty abbreviatedIRI="star-wars:characterName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty abbreviatedIRI="star-wars:characterSpiece"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty abbreviatedIRI="star-wars:isForceSensitive"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty abbreviatedIRI="star-wars:lightsaberColor"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty abbreviatedIRI="star-wars:planetType"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty abbreviatedIRI="star-wars:premiereDate"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty abbreviatedIRI="star-wars:title"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Blaster</AbbreviatedIRI>
+        <Literal xml:lang="en">Blaster</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:C-3PO</AbbreviatedIRI>
+        <Literal xml:lang="en">C-3PO</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Character</AbbreviatedIRI>
+        <Literal xml:lang="en">Character</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Corellia</AbbreviatedIRI>
+        <Literal xml:lang="en">Corellia</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Coruscant</AbbreviatedIRI>
+        <Literal xml:lang="en">Coruscant</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:DarthVader</AbbreviatedIRI>
+        <Literal xml:lang="en">Darth Vader</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:DeathStar</AbbreviatedIRI>
+        <Literal>DeathStar</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Droid</AbbreviatedIRI>
+        <Literal xml:lang="en">Droid</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Episode</AbbreviatedIRI>
+        <Literal>Episode</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Episode_IV_A_new_hope</AbbreviatedIRI>
+        <Literal>Episode IV</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Episode_V</AbbreviatedIRI>
+        <Literal>Episode V</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Episode_VI</AbbreviatedIRI>
+        <Literal>Episode VI</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:ForceUser</AbbreviatedIRI>
+        <Literal xml:lang="en">ForceUser</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:GalacticEmpire</AbbreviatedIRI>
+        <Literal xml:lang="en">Galactic Empire</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:HanSolo</AbbreviatedIRI>
+        <Literal xml:lang="en">Han Solo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Jedi</AbbreviatedIRI>
+        <Literal xml:lang="en">Jedi</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:JediMaster</AbbreviatedIRI>
+        <Literal xml:lang="en">JediMaster</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:JediOnlyMaster</AbbreviatedIRI>
+        <Literal xml:lang="en">JediOnlyMaster</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Lightsaber</AbbreviatedIRI>
+        <Literal xml:lang="en">Lightsaber</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:LightsaberWielder</AbbreviatedIRI>
+        <Literal xml:lang="en">LightsaberWielder</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:LukeSkywalker</AbbreviatedIRI>
+        <Literal xml:lang="en">Luke Skywalker</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:MilleniumFalcon</AbbreviatedIRI>
+        <Literal xml:lang="en">Millenium Falcon</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:ObiWanKenobi</AbbreviatedIRI>
+        <Literal xml:lang="en">Obi Wan Kenobi</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Organisation</AbbreviatedIRI>
+        <Literal xml:lang="en">Organisation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Pilot</AbbreviatedIRI>
+        <Literal>Pilot</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Planet</AbbreviatedIRI>
+        <Literal xml:lang="en">Planet</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:R2-D2</AbbreviatedIRI>
+        <Literal xml:lang="en">R2-D2</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Rebeliants</AbbreviatedIRI>
+        <Literal xml:lang="en">Rebeliants</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Sith</AbbreviatedIRI>
+        <Literal xml:lang="en">Sith</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Spaceship</AbbreviatedIRI>
+        <Literal xml:lang="en">Spaceship</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:TVSeries</AbbreviatedIRI>
+        <Literal>TVSeries</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Tatooine</AbbreviatedIRI>
+        <Literal xml:lang="en">Tatooine</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Weapon</AbbreviatedIRI>
+        <Literal xml:lang="en">Weapon</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:X-Wing</AbbreviatedIRI>
+        <Literal xml:lang="en">X-Wing</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:Yoda</AbbreviatedIRI>
+        <Literal xml:lang="en">Yoda</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:characterName</AbbreviatedIRI>
+        <Literal xml:lang="en">characterName</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:characterOrganisation</AbbreviatedIRI>
+        <Literal xml:lang="en">characterOrganisation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:characterSpiece</AbbreviatedIRI>
+        <Literal>characterSpiece</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:comesFromPlanet</AbbreviatedIRI>
+        <Literal xml:lang="en">comesFromPlanet</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:hasAWeapon</AbbreviatedIRI>
+        <Literal xml:lang="en">hasAWeapon</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:isEnemyOf</AbbreviatedIRI>
+        <Literal>isEnemyOf</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:isForceSensitive</AbbreviatedIRI>
+        <Literal xml:lang="en">isForceSensitive</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:isHomePlanetOf</AbbreviatedIRI>
+        <Literal>isHomePlanetOf</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:isMasterOf</AbbreviatedIRI>
+        <Literal xml:lang="en">isMasterOf</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:isPilotedBy</AbbreviatedIRI>
+        <Literal>isPilotedBy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:lightsaberColor</AbbreviatedIRI>
+        <Literal xml:lang="en">lightsaberColor</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:pilotsSpaceship</AbbreviatedIRI>
+        <Literal xml:lang="en">pilotsSpaceship</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:planetType</AbbreviatedIRI>
+        <Literal xml:lang="en">planetType</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:premiereDate</AbbreviatedIRI>
+        <Literal xml:lang="en">premiereDate</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>star-wars:title</AbbreviatedIRI>
+        <Literal xml:lang="en">title</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
