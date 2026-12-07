@@ -1,0 +1,36 @@
+@prefix rdf:       <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sh:        <http://www.w3.org/ns/shacl#> .
+@prefix xsd:       <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs:      <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:       <http://www.w3.org/2002/07/owl#> .
+@prefix star-wars: <https://DreamTeam/star-wars/> .
+
+star-wars:CharacterShape
+    a sh:NodeShape ;
+    sh:targetClass star-wars:Character ;
+    sh:property [
+        sh:path star-wars:characterName ;
+        sh:minCount 1 ;
+        sh:datatype xsd:string ;
+    ] ;
+    sh:property [
+        sh:path star-wars:isForceSensitive ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:boolean ;
+    ] .
+
+star-wars:SithLimit
+    a sh:NodeShape ;
+    sh:targetNode star-wars:Sith ;
+    sh:property [
+        sh:path [ sh:inversePath rdf:type ] ;
+        sh:maxCount 2 ;
+    ] .
+
+star-wars:JediNotSith
+    a sh:NodeShape ;
+    sh:targetClass star-wars:Jedi ;
+    sh:not [
+        sh:class star-wars:Sith ;
+    ] .

@@ -1,0 +1,672 @@
+@prefix : <urn:webprotege:ontology:c3a81624-5bd6-462c-b8c0-0a1eae574675#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <urn:webprotege:ontology:c3a81624-5bd6-462c-b8c0-0a1eae574675> .
+
+<urn:webprotege:ontology:c3a81624-5bd6-462c-b8c0-0a1eae574675> rdf:type owl:Ontology .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled
+<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  https://DreamTeam/star-wars/characterOrganisation
+<https://DreamTeam/star-wars/characterOrganisation> rdf:type owl:ObjectProperty ;
+                                                    rdfs:subPropertyOf owl:topObjectProperty ;
+                                                    rdfs:domain <https://DreamTeam/star-wars/Character> ;
+                                                    rdfs:range <https://DreamTeam/star-wars/Organisation> ;
+                                                    rdfs:label "characterOrganisation"@en .
+
+
+###  https://DreamTeam/star-wars/comesFromPlanet
+<https://DreamTeam/star-wars/comesFromPlanet> rdf:type owl:ObjectProperty ;
+                                              rdfs:subPropertyOf owl:topObjectProperty ;
+                                              rdfs:domain <https://DreamTeam/star-wars/Character> ;
+                                              rdfs:range <https://DreamTeam/star-wars/Planet> ;
+                                              rdfs:label "comesFromPlanet"@en .
+
+
+###  https://DreamTeam/star-wars/hasAWeapon
+<https://DreamTeam/star-wars/hasAWeapon> rdf:type owl:ObjectProperty ;
+                                         rdfs:subPropertyOf owl:topObjectProperty ;
+                                         rdfs:domain <https://DreamTeam/star-wars/Character> ;
+                                         rdfs:range <https://DreamTeam/star-wars/Weapon> ;
+                                         rdfs:label "hasAWeapon"@en .
+
+
+###  https://DreamTeam/star-wars/isEnemyOf
+<https://DreamTeam/star-wars/isEnemyOf> rdf:type owl:ObjectProperty ;
+                                        rdfs:subPropertyOf owl:topObjectProperty ;
+                                        rdfs:domain <https://DreamTeam/star-wars/Organisation> ;
+                                        rdfs:range <https://DreamTeam/star-wars/Organisation> ;
+                                        rdfs:label "isEnemyOf" .
+
+
+###  https://DreamTeam/star-wars/isHomePlanetOf
+<https://DreamTeam/star-wars/isHomePlanetOf> rdf:type owl:ObjectProperty ;
+                                             rdfs:subPropertyOf owl:topObjectProperty ;
+                                             rdfs:domain <https://DreamTeam/star-wars/Planet> ;
+                                             rdfs:range <https://DreamTeam/star-wars/Character> ;
+                                             rdfs:label "isHomePlanetOf" .
+
+
+###  https://DreamTeam/star-wars/isMasterOf
+<https://DreamTeam/star-wars/isMasterOf> rdf:type owl:ObjectProperty ;
+                                         rdfs:subPropertyOf owl:topObjectProperty ;
+                                         rdfs:domain [ rdf:type owl:Class ;
+                                                       owl:unionOf ( <https://DreamTeam/star-wars/Jedi>
+                                                                     <https://DreamTeam/star-wars/Sith>
+                                                                   )
+                                                     ] ;
+                                         rdfs:range [ rdf:type owl:Class ;
+                                                      owl:unionOf ( <https://DreamTeam/star-wars/Jedi>
+                                                                    <https://DreamTeam/star-wars/Sith>
+                                                                  )
+                                                    ] ;
+                                         rdfs:label "isMasterOf"@en .
+
+
+###  https://DreamTeam/star-wars/isPilotedBy
+<https://DreamTeam/star-wars/isPilotedBy> rdf:type owl:ObjectProperty ;
+                                          rdfs:subPropertyOf owl:topObjectProperty ;
+                                          rdfs:domain <https://DreamTeam/star-wars/Spaceship> ;
+                                          rdfs:range <https://DreamTeam/star-wars/Pilot> ;
+                                          rdfs:label "isPilotedBy" .
+
+
+###  https://DreamTeam/star-wars/pilotsSpaceship
+<https://DreamTeam/star-wars/pilotsSpaceship> rdf:type owl:ObjectProperty ;
+                                              rdfs:subPropertyOf owl:topObjectProperty ;
+                                              rdfs:domain <https://DreamTeam/star-wars/Pilot> ;
+                                              rdfs:range <https://DreamTeam/star-wars/Spaceship> ;
+                                              rdfs:label "pilotsSpaceship"@en .
+
+
+###  urn:webprotege:ontology:c3a81624-5bd6-462c-b8c0-0a1eae574675#isAFatherOf
+:isAFatherOf rdf:type owl:ObjectProperty ;
+             rdfs:domain <https://DreamTeam/star-wars/Character> ;
+             rdfs:range <https://DreamTeam/star-wars/Character> ;
+             rdfs:label "isAFatherOf" .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  https://DreamTeam/star-wars/characterName
+<https://DreamTeam/star-wars/characterName> rdf:type owl:DatatypeProperty ;
+                                            rdfs:subPropertyOf owl:topDataProperty ;
+                                            rdfs:domain <https://DreamTeam/star-wars/Character> ;
+                                            rdfs:range xsd:string ;
+                                            rdfs:label "characterName"@en .
+
+
+###  https://DreamTeam/star-wars/characterSpiece
+<https://DreamTeam/star-wars/characterSpiece> rdf:type owl:DatatypeProperty ;
+                                              rdfs:domain <https://DreamTeam/star-wars/Character> ;
+                                              rdfs:range xsd:string ;
+                                              rdfs:label "characterSpiece" .
+
+
+###  https://DreamTeam/star-wars/isForceSensitive
+<https://DreamTeam/star-wars/isForceSensitive> rdf:type owl:DatatypeProperty ;
+                                               rdfs:subPropertyOf owl:topDataProperty ;
+                                               rdfs:domain <https://DreamTeam/star-wars/Character> ;
+                                               rdfs:range xsd:boolean ;
+                                               rdfs:label "isForceSensitive"@en .
+
+
+###  https://DreamTeam/star-wars/lightsaberColor
+<https://DreamTeam/star-wars/lightsaberColor> rdf:type owl:DatatypeProperty ;
+                                              rdfs:subPropertyOf owl:topDataProperty ;
+                                              rdfs:domain <https://DreamTeam/star-wars/LightsaberWielder> ;
+                                              rdfs:range xsd:string ;
+                                              rdfs:label "lightsaberColor"@en .
+
+
+###  https://DreamTeam/star-wars/planetType
+<https://DreamTeam/star-wars/planetType> rdf:type owl:DatatypeProperty ;
+                                         rdfs:domain <https://DreamTeam/star-wars/Planet> ;
+                                         rdfs:range xsd:string ;
+                                         rdfs:label "planetType"@en .
+
+
+###  https://DreamTeam/star-wars/premiereDate
+<https://DreamTeam/star-wars/premiereDate> rdf:type owl:DatatypeProperty ;
+                                           rdfs:subPropertyOf owl:topDataProperty ;
+                                           rdf:type owl:FunctionalProperty ;
+                                           rdfs:domain [ rdf:type owl:Class ;
+                                                         owl:unionOf ( <https://DreamTeam/star-wars/Episode>
+                                                                       <https://DreamTeam/star-wars/TVSeries>
+                                                                     )
+                                                       ] ;
+                                           rdfs:range xsd:dateTime ;
+                                           rdfs:label "premiereDate"@en .
+
+
+###  https://DreamTeam/star-wars/title
+<https://DreamTeam/star-wars/title> rdf:type owl:DatatypeProperty ;
+                                    rdfs:subPropertyOf owl:topDataProperty ;
+                                    rdfs:range xsd:string ;
+                                    rdfs:label "title"@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  https://DreamTeam/star-wars/Blaster
+<https://DreamTeam/star-wars/Blaster> rdf:type owl:Class ;
+                                      rdfs:subClassOf <https://DreamTeam/star-wars/Weapon> ;
+                                      owl:disjointWith <https://DreamTeam/star-wars/DeathStar> ,
+                                                       <https://DreamTeam/star-wars/Lightsaber> ;
+                                      rdfs:label "Blaster"@en .
+
+
+###  https://DreamTeam/star-wars/Character
+<https://DreamTeam/star-wars/Character> rdf:type owl:Class ;
+                                        owl:disjointWith <https://DreamTeam/star-wars/Episode> ,
+                                                         <https://DreamTeam/star-wars/Organisation> ,
+                                                         <https://DreamTeam/star-wars/Planet> ,
+                                                         <https://DreamTeam/star-wars/Spaceship> ,
+                                                         <https://DreamTeam/star-wars/Weapon> ;
+                                        rdfs:label "Character"@en .
+
+
+###  https://DreamTeam/star-wars/DeathStar
+<https://DreamTeam/star-wars/DeathStar> rdf:type owl:Class ;
+                                        rdfs:subClassOf <https://DreamTeam/star-wars/Spaceship> ,
+                                                        <https://DreamTeam/star-wars/Weapon> ;
+                                        owl:disjointWith <https://DreamTeam/star-wars/Lightsaber> ;
+                                        rdfs:label "DeathStar" .
+
+
+###  https://DreamTeam/star-wars/Droid
+<https://DreamTeam/star-wars/Droid> rdf:type owl:Class ;
+                                    rdfs:subClassOf <https://DreamTeam/star-wars/Character> ;
+                                    owl:disjointWith <https://DreamTeam/star-wars/Jedi> ,
+                                                     <https://DreamTeam/star-wars/LightsaberWielder> ,
+                                                     <https://DreamTeam/star-wars/Sith> ;
+                                    rdfs:label "Droid"@en .
+
+
+###  https://DreamTeam/star-wars/Episode
+<https://DreamTeam/star-wars/Episode> rdf:type owl:Class ;
+                                      owl:disjointWith <https://DreamTeam/star-wars/Organisation> ,
+                                                       <https://DreamTeam/star-wars/Planet> ,
+                                                       <https://DreamTeam/star-wars/Spaceship> ,
+                                                       <https://DreamTeam/star-wars/TVSeries> ,
+                                                       <https://DreamTeam/star-wars/Weapon> ;
+                                      rdfs:label "Episode" .
+
+
+###  https://DreamTeam/star-wars/ForceUser
+<https://DreamTeam/star-wars/ForceUser> rdf:type owl:Class ;
+                                        owl:equivalentClass [ rdf:type owl:Class ;
+                                                              owl:unionOf ( <https://DreamTeam/star-wars/Jedi>
+                                                                            <https://DreamTeam/star-wars/Sith>
+                                                                          )
+                                                            ] ;
+                                        rdfs:subClassOf <https://DreamTeam/star-wars/Character> ;
+                                        rdfs:label "ForceUser"@en .
+
+
+###  https://DreamTeam/star-wars/Jedi
+<https://DreamTeam/star-wars/Jedi> rdf:type owl:Class ;
+                                   rdfs:subClassOf <https://DreamTeam/star-wars/Character> ;
+                                   owl:disjointWith <https://DreamTeam/star-wars/Sith> ;
+                                   rdfs:label "Jedi"@en .
+
+
+###  https://DreamTeam/star-wars/JediMaster
+<https://DreamTeam/star-wars/JediMaster> rdf:type owl:Class ;
+                                         rdfs:subClassOf <https://DreamTeam/star-wars/Jedi> ,
+                                                         [ rdf:type owl:Restriction ;
+                                                           owl:onProperty <https://DreamTeam/star-wars/hasAWeapon> ;
+                                                           owl:someValuesFrom <https://DreamTeam/star-wars/Lightsaber>
+                                                         ] ,
+                                                         [ rdf:type owl:Restriction ;
+                                                           owl:onProperty <https://DreamTeam/star-wars/isMasterOf> ;
+                                                           owl:someValuesFrom <https://DreamTeam/star-wars/Jedi>
+                                                         ] ,
+                                                         [ rdf:type owl:Restriction ;
+                                                           owl:onProperty <https://DreamTeam/star-wars/isMasterOf> ;
+                                                           owl:allValuesFrom <https://DreamTeam/star-wars/Jedi>
+                                                         ] ;
+                                         rdfs:label "JediMaster"@en .
+
+
+###  https://DreamTeam/star-wars/JediOnlyMaster
+<https://DreamTeam/star-wars/JediOnlyMaster> rdf:type owl:Class ;
+                                             owl:equivalentClass [ owl:intersectionOf ( <https://DreamTeam/star-wars/Jedi>
+                                                                                        [ rdf:type owl:Restriction ;
+                                                                                          owl:onProperty <https://DreamTeam/star-wars/isMasterOf> ;
+                                                                                          owl:allValuesFrom <https://DreamTeam/star-wars/Jedi>
+                                                                                        ]
+                                                                                      ) ;
+                                                                   rdf:type owl:Class
+                                                                 ] ;
+                                             rdfs:label "JediOnlyMaster"@en .
+
+
+###  https://DreamTeam/star-wars/Lightsaber
+<https://DreamTeam/star-wars/Lightsaber> rdf:type owl:Class ;
+                                         rdfs:subClassOf <https://DreamTeam/star-wars/Weapon> ;
+                                         rdfs:label "Lightsaber"@en .
+
+
+###  https://DreamTeam/star-wars/LightsaberWielder
+<https://DreamTeam/star-wars/LightsaberWielder> rdf:type owl:Class ;
+                                                owl:equivalentClass [ owl:intersectionOf ( <https://DreamTeam/star-wars/Character>
+                                                                                           [ rdf:type owl:Restriction ;
+                                                                                             owl:onProperty <https://DreamTeam/star-wars/hasAWeapon> ;
+                                                                                             owl:someValuesFrom <https://DreamTeam/star-wars/Lightsaber>
+                                                                                           ]
+                                                                                         ) ;
+                                                                      rdf:type owl:Class
+                                                                    ] ;
+                                                rdfs:label "LightsaberWielder"@en .
+
+
+###  https://DreamTeam/star-wars/Organisation
+<https://DreamTeam/star-wars/Organisation> rdf:type owl:Class ;
+                                           rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <https://DreamTeam/star-wars/isEnemyOf> ;
+                                                             owl:someValuesFrom <https://DreamTeam/star-wars/Organisation>
+                                                           ] ;
+                                           owl:disjointWith <https://DreamTeam/star-wars/Planet> ,
+                                                            <https://DreamTeam/star-wars/Spaceship> ,
+                                                            <https://DreamTeam/star-wars/Weapon> ;
+                                           rdfs:label "Organisation"@en .
+
+
+###  https://DreamTeam/star-wars/Pilot
+<https://DreamTeam/star-wars/Pilot> rdf:type owl:Class ;
+                                    rdfs:subClassOf <https://DreamTeam/star-wars/Character> ,
+                                                    [ rdf:type owl:Restriction ;
+                                                      owl:onProperty <https://DreamTeam/star-wars/pilotsSpaceship> ;
+                                                      owl:someValuesFrom <https://DreamTeam/star-wars/Spaceship>
+                                                    ] ;
+                                    rdfs:label "Pilot" .
+
+
+###  https://DreamTeam/star-wars/Planet
+<https://DreamTeam/star-wars/Planet> rdf:type owl:Class ;
+                                     rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                       owl:onProperty <https://DreamTeam/star-wars/isHomePlanetOf> ;
+                                                       owl:someValuesFrom <https://DreamTeam/star-wars/Character>
+                                                     ] ;
+                                     owl:disjointWith <https://DreamTeam/star-wars/Spaceship> ,
+                                                      <https://DreamTeam/star-wars/Weapon> ;
+                                     rdfs:label "Planet"@en .
+
+
+###  https://DreamTeam/star-wars/Sith
+<https://DreamTeam/star-wars/Sith> rdf:type owl:Class ;
+                                   rdfs:subClassOf <https://DreamTeam/star-wars/Character> ;
+                                   rdfs:label "Sith"@en .
+
+
+###  https://DreamTeam/star-wars/Spaceship
+<https://DreamTeam/star-wars/Spaceship> rdf:type owl:Class ;
+                                        rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                          owl:onProperty <https://DreamTeam/star-wars/isPilotedBy> ;
+                                                          owl:someValuesFrom <https://DreamTeam/star-wars/Pilot>
+                                                        ] ;
+                                        rdfs:label "Spaceship"@en .
+
+
+###  https://DreamTeam/star-wars/TVSeries
+<https://DreamTeam/star-wars/TVSeries> rdf:type owl:Class ;
+                                       rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                         owl:onProperty <https://DreamTeam/star-wars/premiereDate> ;
+                                                         owl:someValuesFrom xsd:dateTime
+                                                       ] ;
+                                       rdfs:label "TVSeries" .
+
+
+###  https://DreamTeam/star-wars/Weapon
+<https://DreamTeam/star-wars/Weapon> rdf:type owl:Class ;
+                                     rdfs:subClassOf owl:Thing ;
+                                     rdfs:label "Weapon"@en .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  https://DreamTeam/star-wars/C-3PO
+<https://DreamTeam/star-wars/C-3PO> rdf:type owl:NamedIndividual ,
+                                             <https://DreamTeam/star-wars/Droid> ;
+                                    <https://DreamTeam/star-wars/characterSpiece> "Droid" ;
+                                    <https://DreamTeam/star-wars/isForceSensitive> "false"^^xsd:boolean ;
+                                    rdfs:label "C-3PO"@en .
+
+
+###  https://DreamTeam/star-wars/Corellia
+<https://DreamTeam/star-wars/Corellia> rdf:type owl:NamedIndividual ,
+                                                <https://DreamTeam/star-wars/Planet> ;
+                                       <https://DreamTeam/star-wars/isHomePlanetOf> <https://DreamTeam/star-wars/HanSolo> ;
+                                       <https://DreamTeam/star-wars/planetType> "Industrial Planet" ;
+                                       rdfs:label "Corellia"@en .
+
+
+###  https://DreamTeam/star-wars/Coruscant
+<https://DreamTeam/star-wars/Coruscant> rdf:type owl:NamedIndividual ,
+                                                 <https://DreamTeam/star-wars/Planet> ;
+                                        <https://DreamTeam/star-wars/isHomePlanetOf> <https://DreamTeam/star-wars/ObiWanKenobi> ;
+                                        <https://DreamTeam/star-wars/planetType> "City Planet" ;
+                                        rdfs:label "Coruscant"@en .
+
+
+###  https://DreamTeam/star-wars/DarthVader
+<https://DreamTeam/star-wars/DarthVader> rdf:type owl:NamedIndividual ,
+                                                  <https://DreamTeam/star-wars/LightsaberWielder> ,
+                                                  <https://DreamTeam/star-wars/Pilot> ,
+                                                  <https://DreamTeam/star-wars/Sith> ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty <https://DreamTeam/star-wars/hasAWeapon> ;
+                                                    owl:someValuesFrom <https://DreamTeam/star-wars/Lightsaber>
+                                                  ] ;
+                                         <https://DreamTeam/star-wars/characterOrganisation> <https://DreamTeam/star-wars/GalacticEmpire> ;
+                                         <https://DreamTeam/star-wars/comesFromPlanet> <https://DreamTeam/star-wars/Tatooine> ;
+                                         <https://DreamTeam/star-wars/characterName> "Anakin Skywalker" ,
+                                                                                     "Darth Vader" ;
+                                         <https://DreamTeam/star-wars/characterSpiece> "Human" ;
+                                         <https://DreamTeam/star-wars/isForceSensitive> "true"^^xsd:boolean ;
+                                         <https://DreamTeam/star-wars/lightsaberColor> "Red" ;
+                                         rdfs:label "Darth Vader"@en .
+
+
+###  https://DreamTeam/star-wars/Episode_IV_A_new_hope
+<https://DreamTeam/star-wars/Episode_IV_A_new_hope> rdf:type owl:NamedIndividual ,
+                                                             <https://DreamTeam/star-wars/Episode> ;
+                                                    <https://DreamTeam/star-wars/premiereDate> "1977-05-25T00:00:00"^^xsd:dateTime ;
+                                                    <https://DreamTeam/star-wars/title> "A New Hope" ;
+                                                    rdfs:label "Episode IV" .
+
+
+###  https://DreamTeam/star-wars/Episode_V
+<https://DreamTeam/star-wars/Episode_V> rdf:type owl:NamedIndividual ,
+                                                 <https://DreamTeam/star-wars/Episode> ;
+                                        <https://DreamTeam/star-wars/premiereDate> "1980-05-21T00:00:00"^^xsd:dateTime ;
+                                        <https://DreamTeam/star-wars/title> "The Empire Strikes Back" ;
+                                        rdfs:label "Episode V" .
+
+
+###  https://DreamTeam/star-wars/Episode_VI
+<https://DreamTeam/star-wars/Episode_VI> rdf:type owl:NamedIndividual ,
+                                                  <https://DreamTeam/star-wars/Episode> ;
+                                         <https://DreamTeam/star-wars/premiereDate> "1983-05-25T00:00:00"^^xsd:dateTime ;
+                                         <https://DreamTeam/star-wars/title> "The Return of the Jedi" ;
+                                         rdfs:label "Episode VI" .
+
+
+###  https://DreamTeam/star-wars/GalacticEmpire
+<https://DreamTeam/star-wars/GalacticEmpire> rdf:type owl:NamedIndividual ,
+                                                      <https://DreamTeam/star-wars/Organisation> ;
+                                             <https://DreamTeam/star-wars/isEnemyOf> <https://DreamTeam/star-wars/Rebeliants> ;
+                                             rdfs:label "Galactic Empire"@en .
+
+
+###  https://DreamTeam/star-wars/HanSolo
+<https://DreamTeam/star-wars/HanSolo> rdf:type owl:NamedIndividual ,
+                                               <https://DreamTeam/star-wars/Pilot> ,
+                                               [ rdf:type owl:Restriction ;
+                                                 owl:onProperty <https://DreamTeam/star-wars/hasAWeapon> ;
+                                                 owl:someValuesFrom <https://DreamTeam/star-wars/Blaster>
+                                               ] ;
+                                      <https://DreamTeam/star-wars/characterOrganisation> <https://DreamTeam/star-wars/Rebeliants> ;
+                                      <https://DreamTeam/star-wars/comesFromPlanet> <https://DreamTeam/star-wars/Corellia> ;
+                                      <https://DreamTeam/star-wars/pilotsSpaceship> <https://DreamTeam/star-wars/MilleniumFalcon> ;
+                                      <https://DreamTeam/star-wars/characterName> "Han Solo" ;
+                                      <https://DreamTeam/star-wars/characterSpiece> "Human" ;
+                                      <https://DreamTeam/star-wars/isForceSensitive> "false"^^xsd:boolean ;
+                                      rdfs:label "Han Solo"@en .
+
+
+###  https://DreamTeam/star-wars/LukeSkywalker
+<https://DreamTeam/star-wars/LukeSkywalker> rdf:type owl:NamedIndividual ,
+                                                     <https://DreamTeam/star-wars/Jedi> ,
+                                                     <https://DreamTeam/star-wars/LightsaberWielder> ,
+                                                     <https://DreamTeam/star-wars/Pilot> ,
+                                                     [ rdf:type owl:Restriction ;
+                                                       owl:onProperty <https://DreamTeam/star-wars/hasAWeapon> ;
+                                                       owl:someValuesFrom <https://DreamTeam/star-wars/Lightsaber>
+                                                     ] ;
+                                            <https://DreamTeam/star-wars/characterOrganisation> <https://DreamTeam/star-wars/Rebeliants> ;
+                                            <https://DreamTeam/star-wars/comesFromPlanet> <https://DreamTeam/star-wars/Tatooine> ;
+                                            <https://DreamTeam/star-wars/pilotsSpaceship> <https://DreamTeam/star-wars/X-Wing> ;
+                                            <https://DreamTeam/star-wars/characterName> "Luke Skywalker" ;
+                                            <https://DreamTeam/star-wars/characterSpiece> "Human" ;
+                                            <https://DreamTeam/star-wars/isForceSensitive> "true"^^xsd:boolean ;
+                                            <https://DreamTeam/star-wars/lightsaberColor> "Blue" ,
+                                                                                          "Green" ;
+                                            rdfs:label "Luke Skywalker"@en .
+
+
+###  https://DreamTeam/star-wars/MilleniumFalcon
+<https://DreamTeam/star-wars/MilleniumFalcon> rdf:type owl:NamedIndividual ,
+                                                       <https://DreamTeam/star-wars/Spaceship> ;
+                                              <https://DreamTeam/star-wars/isPilotedBy> <https://DreamTeam/star-wars/HanSolo> ;
+                                              rdfs:label "Millenium Falcon"@en .
+
+
+###  https://DreamTeam/star-wars/ObiWanKenobi
+<https://DreamTeam/star-wars/ObiWanKenobi> rdf:type owl:NamedIndividual ,
+                                                    <https://DreamTeam/star-wars/Jedi> ,
+                                                    <https://DreamTeam/star-wars/LightsaberWielder> ,
+                                                    [ rdf:type owl:Restriction ;
+                                                      owl:onProperty <https://DreamTeam/star-wars/hasAWeapon> ;
+                                                      owl:someValuesFrom <https://DreamTeam/star-wars/Lightsaber>
+                                                    ] ;
+                                           <https://DreamTeam/star-wars/characterOrganisation> <https://DreamTeam/star-wars/Rebeliants> ;
+                                           <https://DreamTeam/star-wars/comesFromPlanet> <https://DreamTeam/star-wars/Coruscant> ;
+                                           <https://DreamTeam/star-wars/isMasterOf> <https://DreamTeam/star-wars/DarthVader> ,
+                                                                                    <https://DreamTeam/star-wars/LukeSkywalker> ;
+                                           <https://DreamTeam/star-wars/characterName> "Ben Kenobi" ,
+                                                                                       "Obi Wan Kenobi" ;
+                                           <https://DreamTeam/star-wars/characterSpiece> "Human" ;
+                                           <https://DreamTeam/star-wars/isForceSensitive> "true"^^xsd:boolean ;
+                                           <https://DreamTeam/star-wars/lightsaberColor> "Blue" ;
+                                           rdfs:label "Obi Wan Kenobi"@en .
+
+
+###  https://DreamTeam/star-wars/R2-D2
+<https://DreamTeam/star-wars/R2-D2> rdf:type owl:NamedIndividual ,
+                                             <https://DreamTeam/star-wars/Droid> ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty <https://DreamTeam/star-wars/hasAWeapon> ;
+                                               owl:someValuesFrom <https://DreamTeam/star-wars/Blaster>
+                                             ] ;
+                                    <https://DreamTeam/star-wars/characterOrganisation> <https://DreamTeam/star-wars/Rebeliants> ;
+                                    <https://DreamTeam/star-wars/characterSpiece> "Droid" ;
+                                    <https://DreamTeam/star-wars/isForceSensitive> "false"^^xsd:boolean ;
+                                    rdfs:label "R2-D2"@en .
+
+
+###  https://DreamTeam/star-wars/Rebeliants
+<https://DreamTeam/star-wars/Rebeliants> rdf:type owl:NamedIndividual ,
+                                                  <https://DreamTeam/star-wars/Organisation> ;
+                                         <https://DreamTeam/star-wars/isEnemyOf> <https://DreamTeam/star-wars/GalacticEmpire> ;
+                                         rdfs:label "Rebeliants"@en .
+
+
+###  https://DreamTeam/star-wars/Tatooine
+<https://DreamTeam/star-wars/Tatooine> rdf:type owl:NamedIndividual ,
+                                                <https://DreamTeam/star-wars/Planet> ;
+                                       <https://DreamTeam/star-wars/isHomePlanetOf> <https://DreamTeam/star-wars/DarthVader> ,
+                                                                                    <https://DreamTeam/star-wars/LukeSkywalker> ;
+                                       <https://DreamTeam/star-wars/planetType> "Desert Planet" ;
+                                       rdfs:label "Tatooine"@en .
+
+
+###  https://DreamTeam/star-wars/X-Wing
+<https://DreamTeam/star-wars/X-Wing> rdf:type owl:NamedIndividual ,
+                                              <https://DreamTeam/star-wars/Spaceship> ;
+                                     <https://DreamTeam/star-wars/isPilotedBy> <https://DreamTeam/star-wars/LukeSkywalker> ;
+                                     rdfs:label "X-Wing"@en .
+
+
+###  https://DreamTeam/star-wars/Yoda
+<https://DreamTeam/star-wars/Yoda> rdf:type owl:NamedIndividual ,
+                                            <https://DreamTeam/star-wars/Jedi> ,
+                                            <https://DreamTeam/star-wars/LightsaberWielder> ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty <https://DreamTeam/star-wars/hasAWeapon> ;
+                                              owl:someValuesFrom <https://DreamTeam/star-wars/Lightsaber>
+                                            ] ;
+                                   <https://DreamTeam/star-wars/characterOrganisation> <https://DreamTeam/star-wars/Rebeliants> ;
+                                   <https://DreamTeam/star-wars/isMasterOf> <https://DreamTeam/star-wars/LukeSkywalker> ;
+                                   <https://DreamTeam/star-wars/characterName> "Yoda" ;
+                                   <https://DreamTeam/star-wars/characterSpiece> "Unknown" ;
+                                   <https://DreamTeam/star-wars/isForceSensitive> "true"^^xsd:boolean ;
+                                   <https://DreamTeam/star-wars/lightsaberColor> "Green" ;
+                                   rdfs:label "Yoda"@en .
+
+
+#################################################################
+#    Rules
+#################################################################
+
+:x rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+:y rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "S2" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> <https://DreamTeam/star-wars/Character> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :x
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#classPredicate> <https://DreamTeam/star-wars/Character> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> :y
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#propertyPredicate> <https://DreamTeam/star-wars/isMasterOf> ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument1> :x ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument2> :y
+                                                                           ] ;
+                                                                 rdf:rest rdf:nil
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> <https://DreamTeam/star-wars/ForceUser> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :x
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#classPredicate> <https://DreamTeam/star-wars/ForceUser> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> :y
+                                                                ] ;
+                                                      rdf:rest rdf:nil
+                                                    ]
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "S1" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> <https://DreamTeam/star-wars/Character> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :x
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> <https://DreamTeam/star-wars/hasAWeapon> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> :x ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> :y
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#classPredicate> <https://DreamTeam/star-wars/Lightsaber> ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument1> :y
+                                                                           ] ;
+                                                                 rdf:rest rdf:nil
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> <https://DreamTeam/star-wars/LightsaberWielder> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :x
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "S4" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> <https://DreamTeam/star-wars/Character> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :x
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> <https://DreamTeam/star-wars/comesFromPlanet> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> :x ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> :y
+                                                                ] ;
+                                                      rdf:rest rdf:nil
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> <https://DreamTeam/star-wars/Planet> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :y
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "S3" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> <https://DreamTeam/star-wars/Jedi> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :x
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> <https://DreamTeam/star-wars/pilotsSpaceship> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> :x ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> :y
+                                                                ] ;
+                                                      rdf:rest rdf:nil
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> <https://DreamTeam/star-wars/Pilot> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :x
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
